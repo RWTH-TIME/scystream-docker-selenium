@@ -1,2 +1,0 @@
-scystream-sdk==1.2.2
-selenium==4.38.0

@@ -18,15 +18,10 @@ RUN mkdir -p /home/chromeuser/chrome-data && \
 USER chromeuser
 WORKDIR /home/chromeuser
 
-COPY requirements.txt .
-RUN pip install --no-cache-dir -r requirements.txt
-
-COPY . .
-
 ENV CHROME_USER_DATA_DIR="/home/chromeuser/chrome-data"
 ENV DOWNLOAD_DIR="/home/chromeuser/downloads"
 ENV PYTHONDONTWRITEBYTECODE=1
 ENV PYTHONUNBUFFERED=1
 
-CMD ["python3", "-m", "main"]
+CMD [ "bash" ]
 
